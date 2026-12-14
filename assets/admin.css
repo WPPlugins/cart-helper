@@ -1,0 +1,1103 @@
+/*
+ * Cart Helper: styl ekranów wtyczki. Ładowany tylko na jej własnych ekranach.
+ *
+ * Jasny układ w kolorach makeonce, niezależny od schematu kolorów panelu WordPressa.
+ * Fonty (Open Sans, Libre Franklin, licencje SIL OFL w assets/fonts) są w paczce: nic nie idzie do zewnętrznych serwerów.
+ */
+@font-face {
+	font-family: "CH Open Sans";
+	font-style: normal;
+	font-weight: 400 700;
+	font-display: swap;
+	src: url("fonts/open-sans-latin-ext.woff2") format("woff2");
+	unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+
+@font-face {
+	font-family: "CH Open Sans";
+	font-style: normal;
+	font-weight: 400 700;
+	font-display: swap;
+	src: url("fonts/open-sans-latin.woff2") format("woff2");
+	unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+@font-face {
+	font-family: "CH Libre Franklin";
+	font-style: normal;
+	font-weight: 500 700;
+	font-display: swap;
+	src: url("fonts/libre-franklin-latin-ext.woff2") format("woff2");
+	unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+
+@font-face {
+	font-family: "CH Libre Franklin";
+	font-style: normal;
+	font-weight: 500 700;
+	font-display: swap;
+	src: url("fonts/libre-franklin-latin.woff2") format("woff2");
+	unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+/* Tło i marginesy: ten arkusz jest tylko na ekranach wtyczki. */
+#wpcontent {
+	padding-left: 0;
+}
+
+#wpwrap {
+	background: #f5f4f0;
+}
+
+.ch-app {
+	--ch-ink: #151515;
+	--ch-muted: #57554f;
+	--ch-line: #dedbd3;
+	--ch-field: #8b877c;
+	--ch-bg: #f5f4f0;
+	--ch-mint: #76d9b5;
+	--ch-green: #1d6a50;
+	--ch-bar: #2f8a6a;
+	--ch-sand: #d9c6a8;
+	--ch-head: "CH Libre Franklin", "Segoe UI", sans-serif;
+	margin: 0;
+	color: var(--ch-ink);
+	font-family: "CH Open Sans", "Segoe UI", sans-serif;
+	font-size: 14px;
+	line-height: 1.5;
+}
+
+.ch-app *,
+.ch-app *::before,
+.ch-app *::after {
+	box-sizing: border-box;
+}
+
+.ch-app p {
+	font-size: inherit;
+}
+
+/* Komunikaty innych wtyczek (.notice) zostają w swoim wyglądzie. */
+/* :where() nie podnosi wagi reguły, więc kolory zakładek i przycisków poniżej mają pierwszeństwo. */
+.wp-admin .ch-app a:not(:where(.notice a)) {
+	color: var(--ch-green);
+}
+
+.wp-admin .ch-app a:not(:where(.notice a)):hover {
+	color: #124433;
+}
+
+.ch-app a:focus-visible,
+.ch-app button:focus-visible,
+.ch-app summary:focus-visible {
+	outline: 2px solid var(--ch-green);
+	outline-offset: 2px;
+	box-shadow: none;
+}
+
+/* Nagłówek z logo i zakładkami */
+.ch-top {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: 0 36px;
+	padding: 0 32px;
+	background: var(--ch-ink);
+	color: #fff;
+}
+
+.ch-brand {
+	display: flex;
+	align-items: center;
+	gap: 12px;
+	padding: 16px 0;
+}
+
+.ch-brand__text {
+	line-height: 1.15;
+}
+
+.ch-brand__name {
+	display: block;
+	font-size: 23px;
+	font-weight: 700;
+	letter-spacing: -0.03em;
+}
+
+.ch-brand__name span {
+	color: var(--ch-mint);
+}
+
+.ch-brand__by {
+	display: block;
+	font-size: 11px;
+	color: #aaa;
+}
+
+.ch-tabs {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 4px;
+}
+
+.wp-admin .ch-app .ch-tabs a {
+	display: block;
+	padding: 28px 12px 25px;
+	border-bottom: 3px solid transparent;
+	color: #c4c2bc;
+	text-decoration: none;
+}
+
+.wp-admin .ch-app .ch-tabs a:hover {
+	color: #fff;
+}
+
+.wp-admin .ch-app .ch-tabs a.is-active {
+	border-bottom-color: var(--ch-mint);
+	color: #fff;
+	font-weight: 600;
+}
+
+.ch-app .ch-tabs a:focus-visible,
+.ch-app .ch-top__actions a:focus-visible {
+	outline-color: var(--ch-mint);
+}
+
+.ch-top__state {
+	margin-left: auto;
+	padding: 8px 0;
+	color: var(--ch-mint);
+	font-size: 13px;
+	font-weight: 600;
+}
+
+.ch-top__state--off {
+	color: var(--ch-sand);
+}
+
+/* Treść */
+.ch-main {
+	max-width: 1100px;
+	margin: 0 auto;
+	padding: 24px 32px 40px;
+	overflow-wrap: break-word; /* nie "anywhere": tabele ściskały kolumny i rozcinały słowa i kwoty */
+}
+
+.ch-app .ch-title {
+	margin: 0;
+	padding: 0;
+	color: var(--ch-ink);
+	font-family: var(--ch-head);
+	font-size: 28px;
+	font-weight: 700;
+	line-height: 1.3;
+}
+
+.ch-subtitle {
+	margin: 2px 0 14px;
+	color: var(--ch-muted);
+}
+
+.ch-app h2:not(.notice h2) {
+	margin: 26px 0 10px;
+	color: var(--ch-ink);
+	font-family: var(--ch-head);
+	font-size: 18px;
+	font-weight: 600;
+}
+
+.ch-app h3:not(.notice h3) {
+	color: var(--ch-ink);
+	font-family: var(--ch-head);
+}
+
+.ch-muted {
+	color: var(--ch-muted);
+}
+
+.ch-panel {
+	margin: 0 0 16px;
+	padding: 16px 20px;
+	border: 1px solid var(--ch-line);
+	border-radius: 8px;
+	background: #fff;
+}
+
+.ch-panel > h2:first-child {
+	margin-top: 0;
+}
+
+.ch-panel--scroll {
+	overflow-x: auto;
+}
+
+.ch-columns {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: flex-start;
+	gap: 16px;
+	margin-top: 4px;
+}
+
+.ch-columns__wide {
+	flex: 999 1 540px;
+	min-width: 0;
+}
+
+.ch-columns__narrow {
+	flex: 1 1 280px;
+}
+
+/* Przyciski */
+.ch-app .ch-btn,
+.ch-app .button:not(.notice .button) {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	min-height: 40px;
+	padding: 8px 20px;
+	border: 1px solid var(--ch-ink);
+	border-radius: 6px;
+	background: #fff;
+	color: var(--ch-ink);
+	font: inherit;
+	font-weight: 600;
+	line-height: 1.4;
+	text-decoration: none;
+	cursor: pointer;
+}
+
+.wp-admin .ch-app a.ch-btn {
+	color: var(--ch-ink);
+}
+
+.ch-app .ch-btn:hover,
+.ch-app .button:not(.notice .button):hover {
+	background: #f0ede4;
+}
+
+.ch-app .button-primary:not(.notice .button-primary),
+.ch-app .button-primary:not(.notice .button-primary):hover {
+	border-color: var(--ch-ink);
+	background: var(--ch-ink);
+	color: #fff;
+}
+
+.ch-app .ch-btn--mint,
+.ch-app .ch-btn--mint:hover {
+	border-color: var(--ch-mint);
+	background: var(--ch-mint);
+	color: var(--ch-ink);
+	font-weight: 700;
+}
+
+.ch-app .ch-btn:disabled {
+	opacity: 0.5;
+	cursor: default;
+}
+
+.ch-app .wp-editor-wrap .button {
+	min-height: 30px;
+	padding: 2px 10px;
+	border-color: var(--ch-field);
+	font-weight: 400;
+}
+
+.ch-app .ch-linkbtn {
+	min-height: 40px;
+	padding: 0;
+	border: 0;
+	background: transparent;
+	color: var(--ch-green);
+	font: inherit;
+	text-decoration: underline;
+	cursor: pointer;
+}
+
+/* Pola */
+.ch-app input[type="text"],
+.ch-app input[type="email"],
+.ch-app input[type="number"],
+.ch-app select,
+.ch-app textarea:not(.wp-editor-area) {
+	max-width: 100%;
+	min-height: 40px;
+	border: 1px solid var(--ch-field);
+	border-radius: 6px;
+}
+
+/* Pasek trybu pracy */
+.ch-mode {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: 6px 14px;
+	margin: 14px 0;
+	padding: 10px 16px;
+	border: 1px solid var(--ch-line);
+	border-radius: 8px;
+	background: #fff;
+}
+
+/* Filtry */
+.ch-filters {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: flex-end;
+	gap: 10px 14px;
+	margin: 14px 0;
+}
+
+.ch-filters label {
+	display: block;
+	margin-bottom: 3px;
+	color: var(--ch-muted);
+	font-size: 12px;
+}
+
+.ch-filters select {
+	min-width: 170px;
+}
+
+/* KPI: pierwsza karta (odzyskane) ciemna */
+.ch-kpis {
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+	gap: 16px;
+	margin: 16px 0;
+}
+
+.ch-card {
+	padding: 16px 20px;
+	border: 1px solid var(--ch-line);
+	border-radius: 8px;
+	background: #fff;
+}
+
+.ch-app .ch-card__label {
+	margin: 0 0 4px;
+	color: var(--ch-muted);
+}
+
+.ch-app .ch-card__value {
+	margin: 0;
+	font-family: var(--ch-head);
+	font-size: 30px;
+	font-weight: 600;
+	line-height: 1.25;
+}
+
+.ch-app .ch-card__hint {
+	margin: 4px 0 0;
+	color: var(--ch-muted);
+	font-size: 12px;
+}
+
+.ch-kpis .ch-card:first-child {
+	border-color: var(--ch-ink);
+	border-top: 4px solid var(--ch-sand);
+	padding-top: 13px;
+	background: var(--ch-ink);
+	color: #fff;
+}
+
+.ch-app .ch-kpis .ch-card:first-child .ch-card__label,
+.ch-app .ch-kpis .ch-card:first-child .ch-card__hint {
+	color: #c9c7c1;
+}
+
+.ch-app .ch-kpis .ch-card:first-child .ch-card__value {
+	color: var(--ch-mint);
+}
+
+/* Wykresy */
+.ch-chart {
+	margin-bottom: 12px;
+	padding: 16px 20px;
+	border: 1px solid var(--ch-line);
+	border-radius: 8px;
+	background: #fff;
+}
+
+.ch-chart h3 {
+	margin: 0 0 8px;
+	font-size: 15px;
+}
+
+.ch-chart svg {
+	display: block;
+	width: 100%;
+	height: auto;
+}
+
+.ch-chart .ch-bar {
+	fill: var(--ch-bar);
+}
+
+.ch-chart .ch-axis {
+	stroke: var(--ch-ink);
+	stroke-opacity: 0.2;
+}
+
+.ch-chart text {
+	fill: var(--ch-muted);
+	font-size: 11px;
+}
+
+.ch-chart details {
+	margin-top: 8px;
+}
+
+.ch-chart summary {
+	cursor: pointer;
+	font-size: 12px;
+}
+
+/* Lejek */
+.ch-funnel {
+	margin: 0;
+	padding: 0;
+	list-style: none;
+}
+
+.ch-funnel li {
+	display: flex;
+	flex-direction: column;
+	gap: 3px;
+	margin: 0;
+	padding: 7px 0;
+}
+
+.ch-funnel__bar {
+	height: 6px;
+	background: var(--ch-bg);
+}
+
+.ch-funnel__bar > span {
+	display: block;
+	height: 100%;
+	min-width: 2px;
+	background: var(--ch-ink);
+}
+
+.ch-funnel li:last-child .ch-funnel__bar > span {
+	background: var(--ch-bar);
+}
+
+.ch-funnel__num {
+	color: var(--ch-muted);
+	font-size: 12px;
+}
+
+/* Tabele */
+.ch-table {
+	width: 100%;
+	border-collapse: collapse;
+}
+
+.ch-table th,
+.ch-table td {
+	padding: 9px 10px;
+	border-bottom: 1px solid #ece9e2;
+	color: inherit;
+	text-align: left;
+	vertical-align: top;
+}
+
+.ch-table thead th {
+	color: var(--ch-muted);
+	font-size: 12px;
+	font-weight: 600;
+}
+
+.ch-table tbody tr:last-child td,
+.ch-table tbody tr:last-child th {
+	border-bottom: 0;
+}
+
+.ch-table--kv th {
+	width: 240px;
+	font-weight: 600;
+}
+
+/* Chipy statusów */
+.ch-chip {
+	display: inline-block;
+	padding: 2px 8px;
+	border-radius: 4px;
+	background: #ececec;
+	color: #3c434a;
+	font-size: 12px;
+	white-space: nowrap;
+}
+
+.ch-chip--good {
+	background: #dff3e4;
+	color: #0b4a1f;
+}
+
+.ch-chip--warn {
+	background: #fcf0cf;
+	color: #5c3d00;
+}
+
+.ch-chip--info {
+	background: #dfe9fb;
+	color: #12306b;
+}
+
+.ch-chip--bad {
+	background: #fbe3e3;
+	color: #7a1717;
+}
+
+/* Ustawienia */
+.ch-form fieldset {
+	margin: 18px 0;
+	padding: 8px 20px 12px;
+	border: 1px solid var(--ch-line);
+	border-radius: 8px;
+	background: #fff;
+}
+
+.ch-form legend {
+	float: left;
+	width: 100%;
+	margin: 6px 0 2px;
+	padding: 0;
+	font-family: var(--ch-head);
+	font-size: 17px;
+	font-weight: 600;
+}
+
+.ch-form legend + * {
+	clear: both;
+}
+
+.ch-field {
+	margin: 12px 0;
+}
+
+.ch-field > label,
+.ch-field > .ch-field__label {
+	display: block;
+	margin-bottom: 4px;
+	font-weight: 600;
+}
+
+.ch-app .description {
+	max-width: 760px;
+	margin: 4px 0 0;
+	color: var(--ch-muted);
+}
+
+.ch-form textarea {
+	width: 100%;
+	max-width: 640px;
+}
+
+.ch-warn {
+	margin: 12px 0;
+	padding: 10px 14px;
+	border: 1px solid #dba617;
+	border-radius: 6px;
+	background: #fcf0cf;
+	color: #3c2c00;
+}
+
+.ch-pagination {
+	margin: 12px 0;
+}
+
+/* Wiadomości: lista */
+.ch-step {
+	display: flex;
+	gap: 18px;
+	align-items: flex-start;
+}
+
+.ch-step__time {
+	flex: 0 0 112px;
+	padding-top: 20px;
+	text-align: center;
+}
+
+.ch-step__time strong {
+	display: block;
+	padding: 6px 4px;
+	border-radius: 6px;
+	background: var(--ch-ink);
+	color: #fff;
+}
+
+.ch-step__time strong.is-sand {
+	background: var(--ch-sand);
+	color: var(--ch-ink);
+}
+
+.ch-step__time span {
+	display: block;
+	margin-top: 4px;
+	color: var(--ch-muted);
+	font-size: 12px;
+}
+
+.ch-step__card {
+	display: flex;
+	flex: 1;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: 14px;
+	min-width: 0;
+}
+
+.ch-step__info {
+	flex: 1 1 320px;
+}
+
+.ch-app .ch-step__info p {
+	margin: 0;
+	color: var(--ch-muted);
+}
+
+.ch-app .ch-step__info .ch-step__name {
+	color: var(--ch-ink);
+	font-size: 15px;
+	font-weight: 700;
+}
+
+.ch-app .ch-step__info .ch-step__stats {
+	margin-top: 6px;
+	font-size: 13px;
+}
+
+.ch-app .ch-step__info .ch-warn {
+	margin-top: 10px;
+	color: #3c2c00;
+}
+
+.ch-switch {
+	display: flex;
+	align-items: center;
+	gap: 8px;
+	min-height: 44px;
+	min-width: 112px;
+	padding: 0;
+	border: 0;
+	background: transparent;
+	color: var(--ch-ink);
+	font: inherit;
+	cursor: pointer;
+}
+
+.ch-switch__track {
+	display: flex;
+	flex: 0 0 40px;
+	align-items: center;
+	height: 22px;
+	padding: 0 3px;
+	border-radius: 11px;
+	background: var(--ch-field);
+}
+
+.ch-switch__track span {
+	width: 16px;
+	height: 16px;
+	border-radius: 8px;
+	background: #fff;
+}
+
+.ch-switch[aria-checked="true"] .ch-switch__track {
+	justify-content: flex-end;
+	background: var(--ch-green);
+}
+
+.ch-testbox {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: flex-end;
+	gap: 12px;
+	margin-top: 24px;
+}
+
+.ch-testbox__field {
+	flex: 1 1 360px;
+}
+
+.ch-testbox__field label {
+	font-weight: 700;
+}
+
+.ch-app .ch-testbox__field p {
+	margin: 2px 0 8px;
+	color: var(--ch-muted);
+	font-size: 13px;
+}
+
+.ch-testbox__field input {
+	width: 100%;
+	max-width: 360px;
+}
+
+/* Wiadomości: edytor. Nagłówek ten sam co na pozostałych ekranach, po prawej Zamknij i Zapisz. */
+.ch-drawer {
+	min-height: calc(100vh - 32px);
+	background: var(--ch-bg);
+}
+
+.ch-top__actions {
+	display: flex;
+	align-items: center;
+	gap: 18px;
+	margin-left: auto;
+	padding: 8px 0;
+}
+
+.wp-admin .ch-app .ch-top__actions a {
+	color: #c4c2bc;
+}
+
+.wp-admin .ch-app .ch-top__actions a:hover {
+	color: #fff;
+}
+
+.ch-app .ch-editor__form .ch-title {
+	margin-top: 0;
+}
+
+.ch-app .ch-drawer > .notice {
+	margin: 12px 24px;
+}
+
+.ch-editor {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: stretch;
+}
+
+.ch-editor__form {
+	flex: 1 1 500px;
+	min-width: 0;
+	padding: 20px 24px 28px;
+	border-right: 1px solid var(--ch-line);
+	background: #fff;
+}
+
+.ch-editor__row {
+	display: flex;
+	flex-wrap: wrap;
+	justify-content: space-between;
+	gap: 0 14px;
+}
+
+.ch-input {
+	margin-bottom: 14px;
+}
+
+.ch-input > label {
+	display: block;
+	margin-bottom: 5px;
+	font-weight: 600;
+}
+
+.ch-input > input[type="text"],
+.ch-input > textarea {
+	width: 100%;
+}
+
+.ch-input__inline {
+	display: flex;
+	align-items: center;
+	gap: 8px;
+}
+
+.ch-input__inline input {
+	width: 90px;
+}
+
+.ch-inserts {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: 8px;
+	margin-top: 8px;
+}
+
+.ch-insert {
+	min-height: 36px;
+	padding: 4px 10px;
+	border: 1px solid #bdb8aa;
+	border-radius: 6px;
+	background: #fff;
+	font: inherit;
+	cursor: pointer;
+}
+
+.ch-insert code {
+	padding: 0 3px;
+	background: #f0ede4;
+	font-size: 11px;
+}
+
+.ch-note {
+	padding: 12px 14px;
+	border-radius: 6px;
+	background: var(--ch-bg);
+	color: var(--ch-muted);
+}
+
+.ch-editor__preview {
+	flex: 1 1 390px;
+	min-width: 0;
+	padding: 20px;
+	text-align: center;
+}
+
+.ch-seg {
+	display: inline-flex;
+	overflow: hidden;
+	border: 1px solid #cdc9bf;
+	border-radius: 6px;
+	background: #fff;
+}
+
+.ch-seg button {
+	min-height: 40px;
+	padding: 8px 18px;
+	border: 0;
+	background: transparent;
+	color: var(--ch-ink);
+	font: inherit;
+	cursor: pointer;
+}
+
+.ch-seg button[aria-pressed="true"] {
+	background: var(--ch-ink);
+	color: #fff;
+}
+
+.ch-frame {
+	max-width: 100%;
+	margin: 0 auto;
+	overflow: hidden;
+	background: #fff;
+}
+
+.ch-frame iframe {
+	display: block;
+	width: 100%;
+	height: 660px;
+	border: 0;
+}
+
+.ch-frame--phone {
+	width: 376px;
+	border: 8px solid var(--ch-ink);
+	border-radius: 28px;
+}
+
+.ch-frame--desktop {
+	width: 100%;
+	max-width: 680px;
+	border: 1px solid var(--ch-line);
+	border-radius: 8px;
+}
+
+.ch-testsend {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: 8px 12px;
+	max-width: 480px;
+	margin: 8px auto 0;
+	text-align: left;
+}
+
+.ch-testsend > div {
+	flex: 1 1 200px;
+}
+
+.ch-testsend strong,
+.ch-testsend span {
+	display: block;
+}
+
+.ch-testsend span {
+	color: var(--ch-muted);
+	font-size: 13px;
+}
+
+.ch-app .ch-testsend > p {
+	flex: 1 1 100%;
+	margin: 0;
+	color: var(--ch-muted);
+	font-size: 12px;
+}
+
+/* Pole koloru wiadomości: cały zapis #rrggbb widoczny (klasa small-text z WordPressa jest za wąska). */
+.wp-admin .ch-app input#ch-brand-color {
+	width: 9em;
+}
+
+/* Lista koszyków (9 kolumn): szerszy ekran, bez łamania słów; numer, klient, kwota i zamówienie w jednej linii.
+   Gdy brakuje miejsca, tabela przewija się w poziomie (.ch-panel--scroll). */
+@media (min-width: 783px) {
+	.ch-main:has(.ch-table--carts) {
+		max-width: 1320px;
+	}
+
+	.ch-table--carts th,
+	.ch-table--carts td {
+		overflow-wrap: normal;
+	}
+
+	.ch-table--carts th:first-child,
+	.ch-table--carts td:nth-child(1),
+	.ch-table--carts td:nth-child(5),
+	.ch-table--carts td:nth-child(6),
+	.ch-table--carts td:nth-child(9) {
+		white-space: nowrap;
+	}
+}
+
+/* Wąskie ekrany: tabele zamieniają się w karty, bez przewijania w poziomie */
+@media (max-width: 782px) {
+	.ch-top,
+	.ch-main {
+		padding-right: 12px;
+		padding-left: 12px;
+	}
+
+	.wp-admin .ch-app .ch-tabs a {
+		padding: 10px 8px 8px;
+	}
+
+	.ch-filters > div,
+	.ch-filters select {
+		width: 100%;
+	}
+
+	/* Wykres skaluje się do szerokości telefonu, więc napisy w SVG muszą być większe. */
+	.ch-chart svg {
+		overflow: visible;
+	}
+
+	.ch-chart svg text {
+		font-size: 21px;
+	}
+
+	/* Raporty: 4 kolumny na wąskim ekranie. */
+	.ch-panel--scroll .ch-table:not(.ch-table--cards) th,
+	.ch-panel--scroll .ch-table:not(.ch-table--cards) td {
+		padding-right: 5px;
+		padding-left: 5px;
+	}
+
+	.ch-table--cards .ch-chip {
+		white-space: normal;
+	}
+
+	.ch-table--cards thead {
+		position: absolute;
+		width: 1px;
+		height: 1px;
+		overflow: hidden;
+		clip: rect(0 0 0 0);
+	}
+
+	.ch-table--cards,
+	.ch-table--cards tbody,
+	.ch-table--cards tr,
+	.ch-table--cards td {
+		display: block;
+		width: 100%;
+	}
+
+	.ch-table--cards tr {
+		margin-bottom: 10px;
+		border: 1px solid var(--ch-line);
+		border-radius: 6px;
+	}
+
+	.ch-table--cards td {
+		display: flex;
+		justify-content: space-between;
+		gap: 12px;
+		text-align: right;
+	}
+
+	.ch-table--cards td::before {
+		content: attr(data-label);
+		flex: 0 0 38%;
+		font-weight: 600;
+		text-align: left;
+	}
+
+	.ch-table--kv th,
+	.ch-table--kv td {
+		display: block;
+		width: 100%;
+	}
+
+	.ch-table--kv th {
+		padding-bottom: 0;
+		border-bottom: 0;
+	}
+
+	.ch-step {
+		flex-direction: column;
+		gap: 6px;
+	}
+
+	.ch-step__time {
+		flex-basis: auto;
+		padding-top: 0;
+	}
+
+	.ch-step__card {
+		width: 100%;
+	}
+
+	.ch-app .ch-card__value {
+		font-size: 24px;
+	}
+}
+
+/* Szeroki ekran: podgląd zostaje w polu widzenia podczas przewijania formularza. */
+@media (min-width: 1280px) {
+	.ch-editor__preview {
+		position: sticky;
+		top: 32px;
+		align-self: flex-start;
+	}
+
+	.ch-frame iframe {
+		height: clamp(360px, calc(100vh - 300px), 660px);
+	}
+}
+
+/* Okienko potwierdzenia przy wyłączaniu pola zgody. */
+.ch-dialog { max-width: 520px; width: calc(100% - 32px); padding: 24px 28px; border: 1px solid #c3c4c7; border-radius: 8px; box-shadow: 0 12px 40px rgba(0, 0, 0, .25); }
+.ch-dialog::backdrop { background: rgba(0, 0, 0, .55); }
+.ch-app .ch-dialog h2:not(.notice h2) { margin-top: 0; }
+.ch-dialog__buttons { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 0; }
+
+/* Najwęższe telefony (320 px): raporty i karty bez przewijania w bok. */
+@media (max-width: 360px) {
+	.ch-panel--scroll {
+		padding-right: 10px;
+		padding-left: 10px;
+	}
+
+	.ch-panel--scroll .ch-table:not(.ch-table--cards) th,
+	.ch-panel--scroll .ch-table:not(.ch-table--cards) td {
+		padding-right: 3px;
+		padding-left: 3px;
+		font-size: 12px;
+	}
+
+	.ch-table--cards tr,
+	.ch-table--cards td {
+		box-sizing: border-box;
+	}
+}

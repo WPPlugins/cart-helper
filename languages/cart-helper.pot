@@ -1,0 +1,2045 @@
+# Copyright (C) Cart Helper contributors
+# This file is distributed under the GPL-2.0-or-later.
+msgid ""
+msgstr ""
+"Project-Id-Version: Cart Helper 1.1.0\n"
+"POT-Creation-Date: 2026-12-06 14:53+0000\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Domain: cart-helper\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"Language-Team: \n"
+
+#: includes/class-admin-ui.php:23
+#: includes/class-plugin.php:93
+msgid "Dashboard"
+msgstr ""
+
+#: includes/class-admin-ui.php:24
+#: includes/class-carts-admin.php:28
+#: includes/class-carts-admin.php:29
+#: includes/class-carts-admin.php:41
+msgid "Carts"
+msgstr ""
+
+#: includes/class-admin-ui.php:25
+#: includes/class-dashboard.php:358
+#: includes/class-email-admin.php:46
+#: includes/class-email-admin.php:47
+#: includes/class-email-admin.php:253
+#: includes/class-settings-admin.php:122
+msgid "Messages"
+msgstr ""
+
+#: includes/class-admin-ui.php:26
+#: includes/class-analytics-admin.php:24
+#: includes/class-analytics-admin.php:25
+#: includes/class-analytics-admin.php:39
+msgid "Reports"
+msgstr ""
+
+#: includes/class-admin-ui.php:27
+#: includes/class-dashboard.php:357
+#: includes/class-email-admin.php:260
+#: includes/class-settings-admin.php:32
+#: includes/class-settings-admin.php:33
+#: includes/class-settings-admin.php:79
+msgid "Settings"
+msgstr ""
+
+#: includes/class-admin-ui.php:28
+#: includes/class-carts-admin.php:95
+#: includes/class-carts-admin.php:179
+#: includes/class-dashboard.php:218
+#: includes/class-dashboard.php:237
+#: includes/class-dashboard.php:330
+#: includes/class-dashboard.php:340
+#: includes/class-plugin.php:100
+#: includes/class-privacy.php:309
+msgid "Status"
+msgstr ""
+
+#: includes/class-admin-ui.php:85
+msgid "Cart Helper sections"
+msgstr ""
+
+#: includes/class-admin-ui.php:100
+msgid "Sending paused"
+msgstr ""
+
+#: includes/class-admin-ui.php:102
+msgid "Sending on"
+msgstr ""
+
+#: includes/class-admin-ui.php:102
+msgid "Sending off"
+msgstr ""
+
+#: includes/class-analytics-admin.php:41
+#: includes/class-carts-admin.php:43
+#: includes/class-dashboard.php:271
+msgid "Plugin tables are missing. Deactivate and activate the plugin again."
+msgstr ""
+
+#. translators: 1: attribution window in days, 2: history retention in days
+#: includes/class-analytics-admin.php:53
+#, php-format
+msgid "The period is counted from the date the attempt (cart or order) was created. Sales are attributed to a message when the customer clicked its link no more than %1$d days before paying. Records older than %2$d days are deleted, so longer periods will not reach further back."
+msgstr ""
+
+#: includes/class-analytics-admin.php:61
+msgid "A message handed over for sending does not mean it was delivered. The last 3 days or so of the period may still change (the link stays valid for a few days)."
+msgstr ""
+
+#: includes/class-analytics-admin.php:80
+msgid "Abandoned checkouts (checkout)"
+msgstr ""
+
+#: includes/class-analytics-admin.php:80
+msgid "Unpaid orders (pending)"
+msgstr ""
+
+#: includes/class-analytics-admin.php:83
+#: includes/class-dashboard.php:606
+#: includes/class-plugin.php:158
+msgid "Saved attempts"
+msgstr ""
+
+#: includes/class-analytics-admin.php:83
+msgid "Unpaid orders (saved)"
+msgstr ""
+
+#: includes/class-analytics-admin.php:84
+msgid "With a saved address"
+msgstr ""
+
+#: includes/class-analytics-admin.php:84
+msgid "With consent"
+msgstr ""
+
+#: includes/class-analytics-admin.php:85
+msgid "of which saved from the exit popup"
+msgstr ""
+
+#: includes/class-analytics-admin.php:86
+msgid "from the exit popup: later paid"
+msgstr ""
+
+#: includes/class-analytics-admin.php:87
+msgid "Considered abandoned"
+msgstr ""
+
+#: includes/class-analytics-admin.php:88
+#: includes/class-dashboard.php:608
+msgid "Abandoned, eligible for contact"
+msgstr ""
+
+#: includes/class-analytics-admin.php:88
+msgid "Abandoned with consent (eligible for contact)"
+msgstr ""
+
+#: includes/class-analytics-admin.php:89
+msgid "In the sending queue (queued)"
+msgstr ""
+
+#: includes/class-analytics-admin.php:90
+msgid "Sent (handed over to the mail transport)"
+msgstr ""
+
+#: includes/class-analytics-admin.php:91
+msgid "of which sent manually"
+msgstr ""
+
+#: includes/class-analytics-admin.php:92
+msgid "Failed sending attempts"
+msgstr ""
+
+#: includes/class-analytics-admin.php:93
+msgid "Link clicks (records)"
+msgstr ""
+
+#: includes/class-analytics-admin.php:94
+msgid "Uncertain clicks only (possible mail scanner, not counted)"
+msgstr ""
+
+#: includes/class-analytics-admin.php:95
+msgid "Clicks with no effect (products unavailable)"
+msgstr ""
+
+#: includes/class-analytics-admin.php:96
+msgid "Paid after the message was sent"
+msgstr ""
+
+#: includes/class-analytics-admin.php:97
+msgid "of which recovered from email"
+msgstr ""
+
+#: includes/class-analytics-admin.php:98
+msgid "of which paid, not attributed to email"
+msgstr ""
+
+#: includes/class-analytics-admin.php:99
+#: includes/class-dashboard.php:124
+msgid "Paid, but later invalidated"
+msgstr ""
+
+#: includes/class-analytics-admin.php:100
+msgid "Paid, order not found"
+msgstr ""
+
+#: includes/class-analytics-admin.php:107
+#: includes/class-analytics-admin.php:150
+msgid "Count"
+msgstr ""
+
+#. translators: number of days
+#: includes/class-analytics-admin.php:109
+#: includes/class-analytics-admin.php:152
+#, php-format
+msgid "%d days"
+msgstr ""
+
+#: includes/class-analytics-admin.php:123
+msgid "Recovered from email: amount"
+msgstr ""
+
+#: includes/class-analytics-admin.php:124
+msgid "Paid, not attributed to email: amount"
+msgstr ""
+
+#: includes/class-analytics-admin.php:126
+msgid "Clicks / sent"
+msgstr ""
+
+#: includes/class-analytics-admin.php:127
+msgid "Attributed purchases / sent"
+msgstr ""
+
+#: includes/class-analytics-admin.php:128
+msgid "Attributed purchases / clicked"
+msgstr ""
+
+#: includes/class-analytics-admin.php:129
+msgid "All paid after sending / sent"
+msgstr ""
+
+#: includes/class-analytics-admin.php:146
+msgid "Total (each order counted once)"
+msgstr ""
+
+#: includes/class-analytics-admin.php:158
+msgid "Revenue attributed to both reminders"
+msgstr ""
+
+#: includes/class-analytics-admin.php:197
+#: includes/class-plugin.php:144
+msgid "no data"
+msgstr ""
+
+#: includes/class-capture.php:69
+#: includes/class-capture.php:120
+#: includes/class-exit-popup.php:81
+msgid "No, thanks"
+msgstr ""
+
+#: includes/class-capture.php:95
+#: includes/class-capture.php:122
+#: includes/class-exit-popup.php:84
+msgid "Privacy policy"
+msgstr ""
+
+#: includes/class-capture.php:124
+msgid "We will not send you a reminder about this cart."
+msgstr ""
+
+#: includes/class-capture.php:125
+msgid "We could not save the withdrawal of your consent. Tick and untick the box to try again. You can also opt out with the link in any reminder."
+msgstr ""
+
+#: includes/class-capture.php:126
+msgid "We could not save your choice. Click \"No, thanks\" again."
+msgstr ""
+
+#: includes/class-carts-admin.php:77
+#: includes/class-dashboard.php:368
+msgid "Period"
+msgstr ""
+
+#. translators: number of days
+#: includes/class-carts-admin.php:80
+#: includes/class-dashboard.php:371
+#, php-format
+msgid "Last %d days"
+msgstr ""
+
+#: includes/class-carts-admin.php:82
+msgid "Entire saved period"
+msgstr ""
+
+#: includes/class-carts-admin.php:86
+#: includes/class-carts-admin.php:178
+#: includes/class-dashboard.php:217
+#: includes/class-dashboard.php:236
+#: includes/class-dashboard.php:376
+#: includes/class-privacy.php:308
+msgid "Source"
+msgstr ""
+
+#: includes/class-carts-admin.php:88
+#: includes/class-dashboard.php:378
+msgid "Both sources"
+msgstr ""
+
+#: includes/class-carts-admin.php:97
+msgid "All statuses"
+msgstr ""
+
+#: includes/class-carts-admin.php:103
+msgid "Filter"
+msgstr ""
+
+#. translators: number of attempts found
+#: includes/class-carts-admin.php:110
+#, php-format
+msgid "Found %d attempt."
+msgid_plural "Found %d attempts."
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/class-carts-admin.php:118
+msgid "No attempts match the selected filters."
+msgstr ""
+
+#: includes/class-carts-admin.php:145
+msgid "Back to the list"
+msgstr ""
+
+#: includes/class-carts-admin.php:148
+msgid "This attempt was not found. It may have been deleted after the retention period."
+msgstr ""
+
+#. translators: 1: consent date, 2: consent text version
+#: includes/class-carts-admin.php:160
+#, php-format
+msgid "yes (since %1$s, text version: %2$s)"
+msgstr ""
+
+#: includes/class-carts-admin.php:167
+#, php-format
+msgid "Wording: %s"
+msgstr ""
+
+#. translators: date
+#: includes/class-carts-admin.php:170
+#, php-format
+msgid "withdrawn (%s)"
+msgstr ""
+
+#: includes/class-carts-admin.php:172
+msgid "none (saved without a consent checkbox)"
+msgstr ""
+
+#: includes/class-carts-admin.php:174
+msgid "not applicable (the unpaid order message is transactional)"
+msgstr ""
+
+#: includes/class-carts-admin.php:174
+#: includes/class-plugin.php:123
+#: includes/class-plugin.php:157
+msgid "none"
+msgstr ""
+
+#: includes/class-carts-admin.php:180
+#: includes/class-dashboard.php:220
+#: includes/class-dashboard.php:239
+#: includes/class-dashboard.php:330
+#: includes/class-dashboard.php:338
+msgid "Customer"
+msgstr ""
+
+#: includes/class-carts-admin.php:180
+msgid "none (not saved, or deleted after the retention period)"
+msgstr ""
+
+#: includes/class-carts-admin.php:181
+msgid "Consent to contact"
+msgstr ""
+
+#: includes/class-carts-admin.php:182
+#: includes/class-dashboard.php:219
+#: includes/class-dashboard.php:238
+#: includes/class-dashboard.php:330
+#: includes/class-dashboard.php:339
+msgid "Created"
+msgstr ""
+
+#: includes/class-carts-admin.php:183
+msgid "Last activity"
+msgstr ""
+
+#: includes/class-carts-admin.php:184
+msgid "Marked as abandoned"
+msgstr ""
+
+#: includes/class-carts-admin.php:185
+#: includes/class-dashboard.php:221
+#: includes/class-dashboard.php:240
+#: includes/class-dashboard.php:330
+#: includes/class-dashboard.php:339
+msgid "Amount"
+msgstr ""
+
+#: includes/class-carts-admin.php:186
+msgid "Message sent"
+msgstr ""
+
+#: includes/class-carts-admin.php:186
+msgid "yes (handed over to the mail system)"
+msgstr ""
+
+#: includes/class-carts-admin.php:186
+#: includes/class-carts-admin.php:187
+#: includes/class-privacy.php:310
+msgid "no"
+msgstr ""
+
+#: includes/class-carts-admin.php:187
+msgid "Link clicked"
+msgstr ""
+
+#: includes/class-carts-admin.php:187
+msgid "yes (may be a mail scanner)"
+msgstr ""
+
+#: includes/class-carts-admin.php:187
+msgid "uncertain (possible mail scanner, not counted)"
+msgstr ""
+
+#: includes/class-carts-admin.php:188
+msgid "Personal data"
+msgstr ""
+
+#: includes/class-carts-admin.php:188
+msgid "stored"
+msgstr ""
+
+#. translators: date
+#: includes/class-carts-admin.php:188
+#, php-format
+msgid "deleted (%s)"
+msgstr ""
+
+#: includes/class-carts-admin.php:191
+#: includes/class-carts-admin.php:193
+#: includes/class-dashboard.php:224
+#: includes/class-dashboard.php:243
+msgid "Order"
+msgstr ""
+
+#: includes/class-carts-admin.php:193
+msgid "(not found)"
+msgstr ""
+
+#. translators: attempt number
+#: includes/class-carts-admin.php:197
+#, php-format
+msgid "Attempt #%d"
+msgstr ""
+
+#: includes/class-carts-admin.php:209
+#: includes/class-privacy.php:312
+msgid "Cart"
+msgstr ""
+
+#: includes/class-carts-admin.php:212
+msgid "No saved items (they are deleted after an opt-out or after the retention period)."
+msgstr ""
+
+#: includes/class-carts-admin.php:215
+#: includes/class-carts-admin.php:225
+msgid "Product"
+msgstr ""
+
+#: includes/class-carts-admin.php:215
+#: includes/class-carts-admin.php:225
+msgid "Variant"
+msgstr ""
+
+#: includes/class-carts-admin.php:215
+#: includes/class-carts-admin.php:225
+msgid "Quantity"
+msgstr ""
+
+#. translators: product ID
+#: includes/class-carts-admin.php:220
+#, php-format
+msgid "Product #%d (unavailable)"
+msgstr ""
+
+#: includes/class-carts-admin.php:232
+msgid "Attempt saved"
+msgstr ""
+
+#: includes/class-carts-admin.php:233
+msgid "Saved from the exit popup"
+msgstr ""
+
+#: includes/class-carts-admin.php:234
+msgid "Status change"
+msgstr ""
+
+#: includes/class-carts-admin.php:235
+msgid "Consent given"
+msgstr ""
+
+#: includes/class-carts-admin.php:236
+msgid "Consent wording recorded"
+msgstr ""
+
+#: includes/class-carts-admin.php:237
+msgid "Reminder cancelled: the consent checkbox was turned back on"
+msgstr ""
+
+#: includes/class-carts-admin.php:238
+msgid "Consent withdrawn"
+msgstr ""
+
+#: includes/class-carts-admin.php:239
+msgid "Saved address dropped (the customer removed or changed it)"
+msgstr ""
+
+#: includes/class-carts-admin.php:240
+msgid "Reminder cancelled: the customer emptied the cart"
+msgstr ""
+
+#: includes/class-carts-admin.php:241
+msgid "Saved without a consent checkbox"
+msgstr ""
+
+#: includes/class-carts-admin.php:242
+msgid "Opted out of reminders"
+msgstr ""
+
+#: includes/class-carts-admin.php:243
+msgid "Abandonment check"
+msgstr ""
+
+#: includes/class-carts-admin.php:244
+msgid "Sending attempt"
+msgstr ""
+
+#: includes/class-carts-admin.php:245
+msgid "Sending skipped"
+msgstr ""
+
+#: includes/class-carts-admin.php:246
+msgid "Link click"
+msgstr ""
+
+#: includes/class-carts-admin.php:247
+msgid "Order linked"
+msgstr ""
+
+#: includes/class-carts-admin.php:248
+msgid "Uncertain click confirmed by an order or payment"
+msgstr ""
+
+#: includes/class-carts-admin.php:249
+msgid "Manual sending"
+msgstr ""
+
+#: includes/class-carts-admin.php:250
+msgid "Personal data deleted"
+msgstr ""
+
+#: includes/class-carts-admin.php:253
+msgid "handed over to the mail system"
+msgstr ""
+
+#: includes/class-carts-admin.php:254
+msgid "handed over to the mail system (test address)"
+msgstr ""
+
+#: includes/class-carts-admin.php:255
+msgid "error"
+msgstr ""
+
+#: includes/class-carts-admin.php:256
+msgid "automation disabled"
+msgstr ""
+
+#: includes/class-carts-admin.php:257
+msgid "cart reminders"
+msgstr ""
+
+#: includes/class-carts-admin.php:258
+msgid "payment reminders"
+msgstr ""
+
+#: includes/class-carts-admin.php:259
+msgid "the address opted out"
+msgstr ""
+
+#: includes/class-carts-admin.php:260
+msgid "test mode (old entries)"
+msgstr ""
+
+#: includes/class-carts-admin.php:261
+msgid "sending paused (site copy)"
+msgstr ""
+
+#: includes/class-carts-admin.php:262
+msgid "cart restored"
+msgstr ""
+
+#: includes/class-carts-admin.php:263
+msgid "proceeded to payment"
+msgstr ""
+
+#: includes/class-carts-admin.php:264
+msgid "products unavailable"
+msgstr ""
+
+#: includes/class-carts-admin.php:265
+msgid "uncertain, not counted"
+msgstr ""
+
+#: includes/class-carts-admin.php:266
+msgid "confirmed"
+msgstr ""
+
+#: includes/class-carts-admin.php:267
+msgid "message limit for this address"
+msgstr ""
+
+#: includes/class-carts-admin.php:268
+msgid "too old to send after the pause"
+msgstr ""
+
+#: includes/class-carts-admin.php:269
+#: includes/class-carts-admin.php:270
+msgid "sending interrupted, result unknown"
+msgstr ""
+
+#: includes/class-carts-admin.php:274
+msgid "opened right after sending"
+msgstr ""
+
+#: includes/class-carts-admin.php:275
+msgid "opened by a known scanner or tool"
+msgstr ""
+
+#: includes/class-carts-admin.php:276
+msgid "address check without opening the page"
+msgstr ""
+
+#: includes/class-carts-admin.php:279
+msgid "Event history"
+msgstr ""
+
+#: includes/class-carts-admin.php:282
+msgid "No events."
+msgstr ""
+
+#: includes/class-carts-admin.php:285
+#: includes/class-carts-admin.php:305
+msgid "When"
+msgstr ""
+
+#: includes/class-carts-admin.php:285
+#: includes/class-carts-admin.php:305
+msgid "Event"
+msgstr ""
+
+#: includes/class-carts-admin.php:285
+#: includes/class-carts-admin.php:305
+msgid "Details"
+msgstr ""
+
+#: includes/class-dashboard.php:82
+msgid "Active"
+msgstr ""
+
+#: includes/class-dashboard.php:83
+msgid "Abandoned"
+msgstr ""
+
+#: includes/class-dashboard.php:84
+msgid "Queued"
+msgstr ""
+
+#: includes/class-dashboard.php:85
+msgid "Sent"
+msgstr ""
+
+#: includes/class-dashboard.php:86
+msgid "Clicked"
+msgstr ""
+
+#: includes/class-dashboard.php:87
+msgid "Recovered"
+msgstr ""
+
+#: includes/class-dashboard.php:88
+msgid "Expired"
+msgstr ""
+
+#: includes/class-dashboard.php:89
+msgid "Suppressed"
+msgstr ""
+
+#: includes/class-dashboard.php:95
+#: includes/class-email-admin.php:264
+#: includes/class-email-template.php:104
+msgid "Unpaid order"
+msgstr ""
+
+#: includes/class-dashboard.php:95
+msgid "Abandoned checkout"
+msgstr ""
+
+#: includes/class-dashboard.php:122
+#: includes/class-dashboard.php:428
+#: includes/class-dashboard.php:612
+msgid "Recovered from email"
+msgstr ""
+
+#: includes/class-dashboard.php:123
+#: includes/class-dashboard.php:438
+msgid "Paid, not attributed to email"
+msgstr ""
+
+#: includes/class-dashboard.php:177
+msgid "disabled: reminders are sent by other code"
+msgstr ""
+
+#: includes/class-dashboard.php:180
+msgid "disabled in Settings (manual sending in the order is available)"
+msgstr ""
+
+#. translators: number of minutes
+#: includes/class-dashboard.php:185
+#, php-format
+msgid "enabled: %d min after the order is placed"
+msgstr ""
+
+#: includes/class-dashboard.php:189
+msgid "disabled (manual sending in the order is available)"
+msgstr ""
+
+#: includes/class-dashboard.php:194
+msgid "Sending paused: a copy of the site or a non-production environment."
+msgstr ""
+
+#: includes/class-dashboard.php:197
+msgid "Sending enabled: messages go out to customers."
+msgstr ""
+
+#: includes/class-dashboard.php:199
+msgid "Sending disabled: nothing is being sent."
+msgstr ""
+
+#: includes/class-dashboard.php:216
+#: includes/class-dashboard.php:235
+msgid "Number"
+msgstr ""
+
+#: includes/class-dashboard.php:222
+#: includes/class-dashboard.php:241
+msgid "Mail sent"
+msgstr ""
+
+#: includes/class-dashboard.php:223
+#: includes/class-dashboard.php:242
+msgid "Clicked through"
+msgstr ""
+
+#: includes/class-dashboard.php:241
+#: includes/class-dashboard.php:242
+#: includes/class-privacy.php:310
+#: includes/class-privacy.php:366
+msgid "yes"
+msgstr ""
+
+#: includes/class-dashboard.php:242
+msgid "uncertain"
+msgstr ""
+
+#: includes/class-dashboard.php:269
+#: includes/class-plugin.php:93
+#: includes/class-privacy.php:337
+msgid "Cart recovery"
+msgstr ""
+
+#. translators: 1: period in days, 2: attribution window in days
+#: includes/class-dashboard.php:292
+#, php-format
+msgid "Period: attempts created in the last %1$d days. “Recovered from email” means the customer clicked the link in the message no more than %2$d days before paying. Details and all figures: the “Reports” screen."
+msgstr ""
+
+#: includes/class-dashboard.php:303
+msgid "Recent carts"
+msgstr ""
+
+#. translators: number of attempts
+#: includes/class-dashboard.php:309
+#, php-format
+msgid "See all attempts from this period (%d)"
+msgstr ""
+
+#: includes/class-dashboard.php:314
+msgid "No attempts have been saved in this period yet."
+msgstr ""
+
+#: includes/class-dashboard.php:349
+msgid "Mail scanners open links on their own. A link opened within a minute after sending, or by a known scanner, is marked as uncertain and is not counted unless an order or payment then follows from the same browser. A scanner that behaves like a person cannot be recognised, so treat these figures as an upper bound."
+msgstr ""
+
+#: includes/class-dashboard.php:356
+#: includes/class-settings-admin.php:87
+msgid "Payment reminder:"
+msgstr ""
+
+#: includes/class-dashboard.php:383
+msgid "Show"
+msgstr ""
+
+#. translators: 1: number of orders, 2: percentage of sent messages
+#: includes/class-dashboard.php:432
+#, php-format
+msgid "orders: %1$d (%2$s of messages sent), paid after a link click, after refunds"
+msgstr ""
+
+#. translators: number of orders
+#: includes/class-dashboard.php:442
+#, php-format
+msgid "orders: %d, paid after a message but without a counted click in time. Not included in recovered sales."
+msgstr ""
+
+#: includes/class-dashboard.php:447
+#: includes/class-dashboard.php:610
+msgid "Messages sent"
+msgstr ""
+
+#: includes/class-dashboard.php:449
+msgid "handed over to the mail system, which does not mean “delivered”"
+msgstr ""
+
+#: includes/class-dashboard.php:452
+#: includes/class-dashboard.php:611
+msgid "Link clicks"
+msgstr ""
+
+#. translators: 1: percentage, 2: number of uncertain clicks
+#: includes/class-dashboard.php:456
+#, php-format
+msgid "clicked / sent: %1$s. Uncertain, not counted: %2$d"
+msgstr ""
+
+#: includes/class-dashboard.php:485
+msgid "Day by day"
+msgstr ""
+
+#: includes/class-dashboard.php:487
+msgid "No message was sent and no sales were attributed in this period."
+msgstr ""
+
+#: includes/class-dashboard.php:490
+msgid "Sends are counted on the day of the first send for a given attempt, sales on the day of payment (store time zone). The first day is incomplete."
+msgstr ""
+
+#. translators: currency code
+#: includes/class-dashboard.php:494
+#, php-format
+msgid "Recovered sales per day (%s)"
+msgstr ""
+
+#. translators: list of currencies
+#: includes/class-dashboard.php:505
+#, php-format
+msgid "The chart shows only the store currency. Sales in other currencies (%s) are on the “Reports” screen."
+msgstr ""
+
+#: includes/class-dashboard.php:512
+msgid "Messages sent per day"
+msgstr ""
+
+#. translators: 1: chart title, 2: highest daily value, 3: first date, 4: last date
+#: includes/class-dashboard.php:549
+#, php-format
+msgid "%1$s. Highest value of a day: %2$s. Range from %3$s to %4$s. Exact figures are in the table below the chart."
+msgstr ""
+
+#: includes/class-dashboard.php:582
+msgid "Show chart data as a table"
+msgstr ""
+
+#: includes/class-dashboard.php:584
+msgid "Day"
+msgstr ""
+
+#: includes/class-dashboard.php:584
+msgid "Value"
+msgstr ""
+
+#: includes/class-dashboard.php:595
+msgid "No values in this period."
+msgstr ""
+
+#: includes/class-dashboard.php:608
+msgid "Abandoned with consent"
+msgstr ""
+
+#: includes/class-dashboard.php:615
+msgid "Funnel"
+msgstr ""
+
+#: includes/class-dashboard.php:622
+msgid "saved attempts"
+msgstr ""
+
+#. translators: 1: number of errors today, 2: number of errors in the last 7 days
+#: includes/class-diagnostics.php:34
+#, php-format
+msgid "today: %1$d, last 7 days: %2$d"
+msgstr ""
+
+#: includes/class-diagnostics.php:46
+msgid "Recent errors and warnings"
+msgstr ""
+
+#: includes/class-diagnostics.php:48
+msgid "No errors or warnings have been recorded."
+msgstr ""
+
+#: includes/class-diagnostics.php:53
+msgid "Last time"
+msgstr ""
+
+#: includes/class-diagnostics.php:54
+msgid "Type"
+msgstr ""
+
+#: includes/class-diagnostics.php:55
+msgid "Details (technical, in English)"
+msgstr ""
+
+#: includes/class-diagnostics.php:56
+msgid "How many times"
+msgstr ""
+
+#: includes/class-diagnostics.php:63
+msgid "Error"
+msgstr ""
+
+#: includes/class-diagnostics.php:63
+msgid "Warning"
+msgstr ""
+
+#: includes/class-diagnostics.php:72
+msgid "Full history in the WooCommerce logs (source: cart-helper)"
+msgstr ""
+
+#: includes/class-diagnostics.php:75
+#: includes/class-diagnostics.php:83
+msgid "Diagnostic report"
+msgstr ""
+
+#: includes/class-diagnostics.php:76
+msgid "If something does not work, copy this report and send it with your description of the problem. The plugin does not send it anywhere by itself. It contains versions, settings, totals, recent errors and the list of active plugins. It contains no email addresses, links with tokens, carts or order data. Read it before you send it."
+msgstr ""
+
+#: includes/class-diagnostics.php:79
+msgid "Copied. You can paste it into your message."
+msgstr ""
+
+#: includes/class-diagnostics.php:80
+msgid "Could not copy automatically. The text is selected: press Ctrl+C (Cmd+C on a Mac)."
+msgstr ""
+
+#: includes/class-diagnostics.php:80
+msgid "Copy diagnostic report"
+msgstr ""
+
+#: includes/class-email-admin.php:82
+msgid "Replace all texts of this message with the ready-made ones? Nothing is saved until you click “Save”."
+msgstr ""
+
+#: includes/class-email-admin.php:83
+msgid "The preview could not be refreshed. Save the message and reload the page."
+msgstr ""
+
+#: includes/class-email-admin.php:157
+#: includes/class-guard.php:152
+#: includes/class-guard.php:162
+#: includes/class-settings-admin.php:51
+msgid "You do not have permission to do this."
+msgstr ""
+
+#: includes/class-email-admin.php:177
+msgid "Test address saved."
+msgstr ""
+
+#: includes/class-email-admin.php:178
+msgid "This is not a valid email address."
+msgstr ""
+
+#: includes/class-email-admin.php:179
+msgid "The test message was handed over for sending to the test address. Check the inbox (this means “handed over to the mail system”, not “delivered”)."
+msgstr ""
+
+#: includes/class-email-admin.php:180
+msgid "The message could not be handed over for sending. Check the store’s mail settings."
+msgstr ""
+
+#: includes/class-email-admin.php:181
+#: includes/class-email-admin.php:446
+msgid "Save the test address first."
+msgstr ""
+
+#: includes/class-email-admin.php:182
+msgid "A test message can only be sent to the saved test address."
+msgstr ""
+
+#: includes/class-email-admin.php:183
+msgid "Message saved. The changes apply to the next messages sent."
+msgstr ""
+
+#: includes/class-email-admin.php:184
+msgid "Default message texts restored."
+msgstr ""
+
+#: includes/class-email-admin.php:185
+msgid "Message switched on."
+msgstr ""
+
+#: includes/class-email-admin.php:186
+msgid "Message switched off."
+msgstr ""
+
+#: includes/class-email-admin.php:224
+#, php-format
+msgid "after %s h"
+msgstr ""
+
+#: includes/class-email-admin.php:227
+#, php-format
+msgid "after %d min"
+msgstr ""
+
+#: includes/class-email-admin.php:231
+#: includes/class-plugin.php:183
+msgid "Payment reminder"
+msgstr ""
+
+#: includes/class-email-admin.php:231
+msgid "Cart reminder"
+msgstr ""
+
+#: includes/class-email-admin.php:255
+#, php-format
+msgid "Figures from the last %d days. After a purchase or an opt-out the message is not sent."
+msgstr ""
+
+#: includes/class-email-admin.php:263
+#: includes/class-email-template.php:103
+msgid "Abandoned cart"
+msgstr ""
+
+#: includes/class-email-admin.php:263
+msgid "without activity"
+msgstr ""
+
+#: includes/class-email-admin.php:264
+msgid "since the order"
+msgstr ""
+
+#: includes/class-email-admin.php:272
+msgid "Address for test messages"
+msgstr ""
+
+#: includes/class-email-admin.php:273
+msgid "The test goes only to this address and contains sample products from the store. It does not touch customer data."
+msgstr ""
+
+#: includes/class-email-admin.php:276
+msgid "Save test address"
+msgstr ""
+
+#: includes/class-email-admin.php:297
+#: includes/class-email-admin.php:432
+msgid "Subject:"
+msgstr ""
+
+#: includes/class-email-admin.php:304
+#, php-format
+msgid "sent %1$s · clicked %2$s · recovered from email %3$s"
+msgstr ""
+
+#: includes/class-email-admin.php:314
+#: includes/class-settings-admin.php:105
+msgid "On this store other code (e.g. an old snippet) is already sending payment reminders. As long as it is active, the Cart Helper payment reminder is blocked so that the customer does not receive two messages."
+msgstr ""
+
+#: includes/class-email-admin.php:324
+msgid "On"
+msgstr ""
+
+#: includes/class-email-admin.php:324
+msgid "Off"
+msgstr ""
+
+#: includes/class-email-admin.php:327
+msgid "Edit"
+msgstr ""
+
+#: includes/class-email-admin.php:342
+msgid "minutes after the order is placed"
+msgstr ""
+
+#: includes/class-email-admin.php:342
+msgid "minutes without activity"
+msgstr ""
+
+#: includes/class-email-admin.php:352
+#: includes/class-exit-popup.php:82
+msgid "Close"
+msgstr ""
+
+#: includes/class-email-admin.php:353
+msgid "Save"
+msgstr ""
+
+#: includes/class-email-admin.php:370
+msgid "Send after"
+msgstr ""
+
+#: includes/class-email-admin.php:377
+msgid "Ready-made texts"
+msgstr ""
+
+#: includes/class-email-admin.php:379
+msgid "Choose…"
+msgstr ""
+
+#: includes/class-email-admin.php:380
+msgid "Default (Polish)"
+msgstr ""
+
+#: includes/class-email-admin.php:381
+msgid "Default (English)"
+msgstr ""
+
+#: includes/class-email-admin.php:406
+msgid "Insert:"
+msgstr ""
+
+#: includes/class-email-admin.php:419
+msgid "The product list, the button with the link and the opt-out link are always added. You cannot remove them by accident."
+msgstr ""
+
+#: includes/class-email-admin.php:420
+msgid "Restore the default texts of this message?"
+msgstr ""
+
+#: includes/class-email-admin.php:424
+msgid "Restore default texts"
+msgstr ""
+
+#: includes/class-email-admin.php:428
+msgid "Preview type"
+msgstr ""
+
+#: includes/class-email-admin.php:429
+msgid "Phone"
+msgstr ""
+
+#: includes/class-email-admin.php:430
+msgid "Desktop"
+msgstr ""
+
+#: includes/class-email-admin.php:434
+msgid "Message preview"
+msgstr ""
+
+#: includes/class-email-admin.php:439
+msgid "Test message"
+msgstr ""
+
+#: includes/class-email-admin.php:444
+#, php-format
+msgid "to %s"
+msgstr ""
+
+#: includes/class-email-admin.php:455
+msgid "Send test"
+msgstr ""
+
+#: includes/class-email-admin.php:457
+msgid "The test sends the last saved content."
+msgstr ""
+
+#: includes/class-email-template.php:111
+msgid "Message subject"
+msgstr ""
+
+#: includes/class-email-template.php:112
+msgid "Heading"
+msgstr ""
+
+#: includes/class-email-template.php:113
+msgid "Body"
+msgstr ""
+
+#: includes/class-email-template.php:114
+msgid "Label next to the total"
+msgstr ""
+
+#: includes/class-email-template.php:115
+msgid "Button text"
+msgstr ""
+
+#: includes/class-email-template.php:116
+msgid "Note below the button"
+msgstr ""
+
+#: includes/class-email-template.php:117
+msgid "Footer"
+msgstr ""
+
+#: includes/class-email-template.php:125
+msgid "Store name"
+msgstr ""
+
+#: includes/class-email-template.php:126
+msgid "Order amount"
+msgstr ""
+
+#: includes/class-email-template.php:126
+#: includes/class-privacy.php:313
+msgid "Cart value"
+msgstr ""
+
+#: includes/class-email-template.php:127
+msgid "Payment link"
+msgstr ""
+
+#: includes/class-email-template.php:127
+msgid "Cart link"
+msgstr ""
+
+#: includes/class-email-template.php:128
+msgid "Link validity"
+msgstr ""
+
+#: includes/class-email-template.php:131
+#: includes/class-privacy.php:318
+#: includes/class-privacy.php:365
+msgid "Order number"
+msgstr ""
+
+#: includes/class-email-template.php:168
+msgid "Complete your order #{order} at {shop}"
+msgstr ""
+
+#: includes/class-email-template.php:169
+msgid "Your order is waiting for payment"
+msgstr ""
+
+#: includes/class-email-template.php:170
+msgid "Your order was placed, but the payment did not finish, perhaps something interrupted it. Nothing is wrong, and you do not need to pick the products again. One click and you are back at the payment."
+msgstr ""
+
+#: includes/class-email-template.php:171
+msgid "To pay"
+msgstr ""
+
+#: includes/class-email-template.php:172
+msgid "Go to payment"
+msgstr ""
+
+#: includes/class-email-template.php:173
+msgid "The link is valid for {days}. Once the order is paid or cancelled, it stops working."
+msgstr ""
+
+#: includes/class-email-template.php:174
+msgid "This is the only message about this order. You are receiving it because an order was placed at {shop} and has not been paid. If you have already paid or the order is not yours, please ignore this message."
+msgstr ""
+
+#: includes/class-email-template.php:178
+#: includes/class-email-template.php:179
+msgid "Your cart is patiently waiting!"
+msgstr ""
+
+#: includes/class-email-template.php:180
+msgid "It looks like your shopping was not finished. No worries! The products you picked are still waiting in your cart, and you can return to your order with a single click."
+msgstr ""
+
+#: includes/class-email-template.php:181
+msgid "Products total"
+msgstr ""
+
+#: includes/class-email-template.php:182
+msgid "Back to my cart"
+msgstr ""
+
+#: includes/class-email-template.php:183
+msgid "The link is valid for {days}. In the cart you will see current prices and availability."
+msgstr ""
+
+#: includes/class-email-template.php:190
+msgid "You are receiving this message because consent to reminders about an unfinished order at {shop} was given for this email address."
+msgstr ""
+
+#: includes/class-email-template.php:195
+msgid "You are receiving this message because this email address was entered while shopping at {shop} and the order was not completed."
+msgstr ""
+
+#. translators: number of days
+#: includes/class-email-template.php:296
+#, php-format
+msgid "%d day"
+msgid_plural "%d days"
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/class-email-template.php:331
+msgid "This is a test message. The link in the button does not lead to a real order."
+msgstr ""
+
+#: includes/class-email-template.php:334
+msgid "This is a test message. The link in the button does not restore a real cart."
+msgstr ""
+
+#. translators: number of items
+#: includes/class-email-template.php:576
+#, php-format
+msgid "Quantity: %d"
+msgstr ""
+
+#: includes/class-email-template.php:597
+msgid "Don’t want to receive reminders like this? Unsubscribe here."
+msgstr ""
+
+#. translators: 1: product name, 2: quantity, 3: price
+#: includes/class-email-template.php:639
+#, php-format
+msgid "- %1$s, quantity: %2$d, %3$s"
+msgstr ""
+
+#: includes/class-email-template.php:650
+msgid "Don’t want to receive reminders like this? Unsubscribe here:"
+msgstr ""
+
+#: includes/class-exit-popup.php:75
+msgid "Save your cart for later"
+msgstr ""
+
+#: includes/class-exit-popup.php:76
+msgid "Leave your email address and we will save this cart. You will be able to return to it with one click on the link in the message, on your phone or on your computer."
+msgstr ""
+
+#: includes/class-exit-popup.php:77
+msgid "Email address"
+msgstr ""
+
+#: includes/class-exit-popup.php:78
+msgid "your@email.com"
+msgstr ""
+
+#: includes/class-exit-popup.php:79
+msgid "Save cart"
+msgstr ""
+
+#: includes/class-exit-popup.php:80
+msgid "Saving…"
+msgstr ""
+
+#: includes/class-exit-popup.php:83
+msgid "If you like, we will save this address and the contents of your cart. If you do not finish your order, we will send you a reminder with a link to your cart. You can opt out of reminders with the link in the message."
+msgstr ""
+
+#: includes/class-exit-popup.php:85
+msgid "Enter a valid email address."
+msgstr ""
+
+#: includes/class-exit-popup.php:86
+msgid "Tick the consent box so that we can send you the cart link."
+msgstr ""
+
+#: includes/class-exit-popup.php:87
+msgid "The cart is already empty, so there is nothing to save."
+msgstr ""
+
+#: includes/class-exit-popup.php:88
+msgid "We could not save the cart. Please try again in a moment."
+msgstr ""
+
+#: includes/class-exit-popup.php:89
+msgid "Cart saved"
+msgstr ""
+
+#: includes/class-exit-popup.php:90
+msgid "If you do not finish your order, we will send reminders with a link to your cart to the address you gave. You can opt out with the link in the message."
+msgstr ""
+
+#: includes/class-exit-popup.php:91
+msgid "Back to shopping"
+msgstr ""
+
+#: includes/class-guard.php:115
+msgid "Sending paused: this database is used at a different address than the one where the plugin was enabled (it looks like a copy of the site). This way the copy will not send customers emails a second time."
+msgstr ""
+
+#: includes/class-guard.php:117
+msgid "Sending paused: this environment is not marked as production (WP_ENVIRONMENT_TYPE)."
+msgstr ""
+
+#. translators: 1: time of the alert, 2: limit per hour
+#: includes/class-guard.php:221
+#, php-format
+msgid "The limit of %2$d messages per hour has been reached (%1$s). Sending for this hour has stopped, and waiting messages will go out in the next hour. If this is not high traffic, check the saved email addresses: they may come from a bot."
+msgstr ""
+
+#. translators: 1: time of the alert, 2: limit per hour
+#: includes/class-guard.php:260
+#, php-format
+msgid "The limit of %2$d new saved carts per hour has been reached (%1$s). Further new carts were not saved until the end of that hour. If this is not high traffic, a bot may be filling in email addresses. If it is real traffic, raise the limit in Settings."
+msgstr ""
+
+#: includes/class-guard.php:331
+msgid "This is the same site, resume sending"
+msgstr ""
+
+#: includes/class-guard.php:333
+msgid "This is production, resume sending"
+msgstr ""
+
+#: includes/class-guard.php:334
+msgid "You can also set WP_ENVIRONMENT_TYPE to production or add this to wp-config.php: define( 'CART_HELPER_ALLOW_SENDING', true );"
+msgstr ""
+
+#: includes/class-mailer.php:664
+msgid "Sample product"
+msgstr ""
+
+#: includes/class-pending.php:374
+msgid "Cart Helper: an automatic payment reminder was sent."
+msgstr ""
+
+#: includes/class-pending.php:556
+msgid "Done. We will not send any more payment reminders to this email address."
+msgstr ""
+
+#: includes/class-pending.php:557
+#: includes/class-restore.php:275
+msgid "Opt-out saved"
+msgstr ""
+
+#: includes/class-pending.php:561
+#: includes/class-restore.php:279
+#: includes/class-restore.php:567
+msgid "Go to the store"
+msgstr ""
+
+#: includes/class-pending.php:566
+msgid "Are you sure you do not want any more payment reminders?"
+msgstr ""
+
+#: includes/class-pending.php:568
+#: includes/class-restore.php:287
+msgid "Yes, unsubscribe"
+msgstr ""
+
+#: includes/class-pending.php:569
+#: includes/class-restore.php:288
+#: includes/class-restore.php:524
+msgid "Unsubscribe"
+msgstr ""
+
+#: includes/class-pending.php:573
+#: includes/class-restore.php:292
+msgid "No, go to the store"
+msgstr ""
+
+#: includes/class-pending.php:959
+#: includes/class-pending.php:997
+msgid "Cart Helper: sending is paused (a copy of the site or a non-production environment). Nothing was sent."
+msgstr ""
+
+#: includes/class-pending.php:961
+msgid "Cart Helper: the order changed while the reminder was being prepared. Nothing was sent. Try again."
+msgstr ""
+
+#. translators: reason
+#: includes/class-pending.php:964
+#: includes/class-pending.php:992
+#, php-format
+msgid "Cart Helper: the payment reminder was NOT sent (%s)."
+msgstr ""
+
+#: includes/class-pending.php:971
+msgid "Send payment reminder (Cart Helper)"
+msgstr ""
+
+#: includes/class-pending.php:1003
+msgid "Cart Helper: the reminder could not be saved. Nothing was sent."
+msgstr ""
+
+#: includes/class-pending.php:1015
+#: includes/class-pending.php:1033
+msgid "Cart Helper: a reminder for this order may be being sent right now. Nothing more was sent. Check the order notes in a few minutes."
+msgstr ""
+
+#: includes/class-pending.php:1019
+#: includes/class-pending.php:1051
+msgid "Cart Helper: the payment link could not be prepared. Nothing was sent."
+msgstr ""
+
+#: includes/class-pending.php:1078
+msgid "Cart Helper: the payment reminder was sent manually to the customer."
+msgstr ""
+
+#: includes/class-pending.php:1078
+msgid "Cart Helper: sending the reminder FAILED, check the mail configuration."
+msgstr ""
+
+#: includes/class-plugin.php:66
+msgid "Cart Helper requires the WooCommerce plugin to be active. Activate WooCommerce to use Cart Helper."
+msgstr ""
+
+#: includes/class-plugin.php:83
+#: includes/class-plugin.php:84
+msgid "Cart Helper"
+msgstr ""
+
+#: includes/class-plugin.php:100
+#: includes/class-plugin.php:194
+msgid "Technical status"
+msgstr ""
+
+#. translators: 1: date, 2: attempt number, 3: result
+#: includes/class-plugin.php:129
+#, php-format
+msgid "%1$s, attempt #%2$d: %3$s"
+msgstr ""
+
+#: includes/class-plugin.php:146
+msgid "active"
+msgstr ""
+
+#: includes/class-plugin.php:146
+msgid "inactive"
+msgstr ""
+
+#: includes/class-plugin.php:148
+msgid "available"
+msgstr ""
+
+#: includes/class-plugin.php:148
+msgid "unavailable"
+msgstr ""
+
+#: includes/class-plugin.php:151
+msgid "Cart Helper version"
+msgstr ""
+
+#: includes/class-plugin.php:152
+msgid "WooCommerce version"
+msgstr ""
+
+#: includes/class-plugin.php:153
+msgid "HPOS"
+msgstr ""
+
+#: includes/class-plugin.php:154
+msgid "Action Scheduler"
+msgstr ""
+
+#: includes/class-plugin.php:155
+msgid "PHP version"
+msgstr ""
+
+#: includes/class-plugin.php:156
+msgid "Database version"
+msgstr ""
+
+#: includes/class-plugin.php:157
+msgid "Tables"
+msgstr ""
+
+#: includes/class-plugin.php:157
+msgid "present"
+msgstr ""
+
+#: includes/class-plugin.php:159
+msgid "Abandoned after"
+msgstr ""
+
+#. translators: number of minutes of inactivity
+#: includes/class-plugin.php:161
+#, php-format
+msgid "%d min of inactivity"
+msgstr ""
+
+#: includes/class-plugin.php:164
+msgid "Message sending"
+msgstr ""
+
+#: includes/class-plugin.php:167
+msgid "enabled: messages go out to customers"
+msgstr ""
+
+#: includes/class-plugin.php:168
+msgid "disabled: nothing is being sent"
+msgstr ""
+
+#: includes/class-plugin.php:169
+msgid "Sending limit"
+msgstr ""
+
+#. translators: limit of messages per hour
+#: includes/class-plugin.php:173
+#, php-format
+msgid "%d messages per hour, the limit has not been exceeded"
+msgstr ""
+
+#: includes/class-plugin.php:176
+msgid "New saved carts limit"
+msgstr ""
+
+#. translators: limit of new saved carts per hour
+#: includes/class-plugin.php:180
+#, php-format
+msgid "%d new carts per hour, the limit has not been exceeded"
+msgstr ""
+
+#: includes/class-plugin.php:184
+msgid "Errors"
+msgstr ""
+
+#: includes/class-plugin.php:185
+msgid "Recent failed sends"
+msgstr ""
+
+#: includes/class-plugin.php:186
+msgid "Data retention"
+msgstr ""
+
+#. translators: 1: days until personal data is deleted, 2: days until the whole record is deleted
+#: includes/class-plugin.php:188
+#, php-format
+msgid "%1$d days (personal data), %2$d days (whole record)"
+msgstr ""
+
+#: includes/class-plugin.php:194
+msgid "Technical data of the plugin and the store. Sales and sending figures are on the “Dashboard” screen."
+msgstr ""
+
+#: includes/class-privacy.php:38
+msgid "If you tick the consent box below the email address at checkout, we will save that address, the contents and value of your cart, and the date, version and wording of your consent. We use them to send you reminders about your unfinished order, with a link to your cart. If you do not give consent, we save nothing for this purpose. The legal basis is your consent."
+msgstr ""
+
+#: includes/class-privacy.php:40
+msgid "You can also give this consent in the window for saving your cart."
+msgstr ""
+
+#: includes/class-privacy.php:43
+msgid "You can withdraw your consent at any time: by unticking the box at checkout or by clicking the opt-out link in the message. The address and cart are then deleted. Withdrawal does not affect the lawfulness of processing before it."
+msgstr ""
+
+#: includes/class-privacy.php:44
+msgid "To keep your choice consistent between pages and browser tabs, we also keep for about 7 days a record of your consent decision with a one-way fingerprint of the address. A technical marker linking a saved cart to that decision is kept as long as the cart is saved."
+msgstr ""
+
+#: includes/class-privacy.php:45
+msgid "After you opt out with the link in a cart message, we keep a one-way fingerprint of the address for 7 days, so that a checkout page opened earlier does not save it again."
+msgstr ""
+
+#: includes/class-privacy.php:47
+msgid "When you enter your email address in the checkout form or in the cart saving window, we save that address and the contents and value of your cart. We use them to send you reminders about your unfinished order, with a link to your cart."
+msgstr ""
+
+#: includes/class-privacy.php:48
+msgid "You can opt out of reminders using the link in the message. We then delete the saved address and cart. To remember your choice, we keep a one-way fingerprint of the address (not the address itself) with no time limit."
+msgstr ""
+
+#: includes/class-privacy.php:50
+msgid "The “No, thanks” link below the email field stops reminders about your current cart. We then delete the saved address and cart."
+msgstr ""
+
+#: includes/class-privacy.php:55
+msgid "If you opt out of reminders using the link in a message, we keep a one-way fingerprint of the address (not the address itself) with no time limit, to remember your choice."
+msgstr ""
+
+#: includes/class-privacy.php:59
+msgid "If you opt out of payment reminders, we save that choice in the order and keep a one-way fingerprint of the address (not the address itself) with no time limit."
+msgstr ""
+
+#: includes/class-privacy.php:62
+msgid "We keep a history of the reminders sent to you. We do not record whether you open the links in them. Cart Helper does not add a tracking pixel to its messages."
+msgstr ""
+
+#: includes/class-privacy.php:62
+msgid "We keep a history of the reminders sent to you. We also record when a link from a message is opened and whether a paid order followed, to measure how well the reminders work. We check the time of the click and the browser name to recognise automatic email scanners. Cart Helper does not add a tracking pixel to its messages. The legal basis for this measurement is our legitimate interest, and you can object to it."
+msgstr ""
+
+#: includes/class-privacy.php:63
+msgid "To protect people from repeated messages, after sending a cart message we keep for 7 days a one-way fingerprint of the address (not the address itself), so that the same address does not receive too many messages."
+msgstr ""
+
+#: includes/class-privacy.php:66
+#, php-format
+msgid "We delete the saved email address and cart %1$d days after the last activity. The rest of the record (dates, amounts, message history and the order number, if there is one) is kept for statistics and deleted after %2$d days. It no longer contains your email address or cart, but a record with an order number can still be linked to your order."
+msgstr ""
+
+#: includes/class-privacy.php:70
+msgid "If you place an order and do not pay for it, we may send you one payment reminder to the address from the order, based on our legitimate interest in completing the order you placed. The message contains a link that lets you opt out of further such messages. If you do, we save a marker in your order."
+msgstr ""
+
+#: includes/class-privacy.php:71
+msgid "You can ask us for access to your data, a copy of it, its correction or deletion, or a restriction of processing, and you can object to processing based on legitimate interest. You can also lodge a complaint with a data protection authority."
+msgstr ""
+
+#: includes/class-privacy.php:91
+msgid "A draft. Add your store name and contact details and check it before publishing."
+msgstr ""
+
+#: includes/class-privacy.php:97
+#: includes/class-privacy.php:110
+msgid "Cart Helper (cart recovery)"
+msgstr ""
+
+#: includes/class-privacy.php:297
+msgid "Cart Helper could not read all of the saved data because of a database error. Run the export again."
+msgstr ""
+
+#: includes/class-privacy.php:304
+#, php-format
+msgid "Product ID %1$d x %2$d"
+msgstr ""
+
+#: includes/class-privacy.php:310
+#: includes/class-privacy.php:366
+msgid "Consent to reminders"
+msgstr ""
+
+#: includes/class-privacy.php:311
+msgid "Consent date (UTC)"
+msgstr ""
+
+#: includes/class-privacy.php:314
+msgid "Last activity (UTC)"
+msgstr ""
+
+#: includes/class-privacy.php:322
+msgid "Consent text version"
+msgstr ""
+
+#: includes/class-privacy.php:323
+msgid "Consent wording"
+msgstr ""
+
+#: includes/class-privacy.php:323
+msgid "not recorded"
+msgstr ""
+
+#: includes/class-privacy.php:332
+msgid "Message and click history (UTC)"
+msgstr ""
+
+#: includes/class-privacy.php:338
+msgid "Cart data saved for reminders about an unfinished order."
+msgstr ""
+
+#: includes/class-privacy.php:347
+msgid "Opt-out from payment reminders"
+msgstr ""
+
+#: includes/class-privacy.php:350
+msgid "Order with the opt-out marker"
+msgstr ""
+
+#: includes/class-privacy.php:362
+msgid "Consent to reminders saved with an order"
+msgstr ""
+
+#: includes/class-privacy.php:416
+msgid "Cart Helper could not delete some of the saved data because of a database error. Run the erasure again."
+msgstr ""
+
+#: includes/class-privacy.php:419
+msgid "Cart Helper keeps a one-way fingerprint of this address so that the opt-out from reminders keeps working."
+msgstr ""
+
+#: includes/class-privacy.php:422
+msgid "Cart Helper keeps the marker of the opt-out from payment reminders in the order, so that the opt-out keeps working."
+msgstr ""
+
+#: includes/class-restore.php:81
+#: includes/class-restore.php:114
+msgid "The products from this cart are no longer available in the store."
+msgstr ""
+
+#: includes/class-restore.php:117
+msgid "Some of the products from the previous cart are no longer available."
+msgstr ""
+
+#: includes/class-restore.php:274
+msgid "Done. We have stopped the cart reminders for this email address and deleted the saved address and cart."
+msgstr ""
+
+#: includes/class-restore.php:285
+msgid "Do you want to stop cart reminders to this email address?"
+msgstr ""
+
+#: includes/class-restore.php:523
+msgid "We could not save your choice. Please try again in a moment."
+msgstr ""
+
+#: includes/class-restore.php:559
+msgid "This link is invalid or has expired."
+msgstr ""
+
+#: includes/class-restore.php:563
+msgid "Link unavailable"
+msgstr ""
+
+#: includes/class-settings-admin.php:65
+msgid "Settings saved."
+msgstr ""
+
+#: includes/class-settings-admin.php:66
+msgid "The consent checkbox stays on. To turn it off, untick it and confirm in the window that appears. The other settings have been saved."
+msgstr ""
+
+#: includes/class-settings-admin.php:95
+msgid "Sending to customers"
+msgstr ""
+
+#: includes/class-settings-admin.php:97
+msgid "Sending enabled"
+msgstr ""
+
+#: includes/class-settings-admin.php:97
+msgid "Main switch: messages about an abandoned cart and an unpaid order go out to customers. Untick to pause sending (e.g. while working on the store)."
+msgstr ""
+
+#: includes/class-settings-admin.php:98
+msgid "Unpaid order reminder"
+msgstr ""
+
+#: includes/class-settings-admin.php:98
+msgid "One message to a customer who placed an order but did not pay for it. Works only when sending is enabled. Untick to send only abandoned cart messages (the manual reminder in the order is still available)."
+msgstr ""
+
+#: includes/class-settings-admin.php:99
+msgid "Messages per hour limit (whole store)"
+msgstr ""
+
+#: includes/class-settings-admin.php:99
+msgid "A safeguard against floods, e.g. when a bot saves many addresses. When exceeded, sending for that hour stops, an alert appears in the dashboard, and waiting messages go out in the next hour. From 1 to 500, default 20."
+msgstr ""
+
+#: includes/class-settings-admin.php:100
+msgid "New saved carts per hour limit (whole store)"
+msgstr ""
+
+#: includes/class-settings-admin.php:100
+msgid "A safeguard against bots that fill in other people’s addresses. When exceeded, new carts are not saved until the next hour and an alert appears in the dashboard. Carts already saved keep updating. From 5 to 1000, default 60. In addition, one address gets at most 2 cart messages in 7 days."
+msgstr ""
+
+#: includes/class-settings-admin.php:110
+msgid "Exit popup"
+msgstr ""
+
+#: includes/class-settings-admin.php:112
+msgid "Popup asking for an email (desktop only)"
+msgstr ""
+
+#: includes/class-settings-admin.php:112
+msgid "When a customer in the cart or at checkout moves the cursor out through the top edge of the window without having ticked the consent, a popup appears asking for an email address so the cart link can be sent. At most once per browser session, with no coupon. There is no popup on phones. Works only when sending is enabled. Saves from the popup have the “Saved from the exit popup” event in the record history."
+msgstr ""
+
+#: includes/class-settings-admin.php:117
+msgid "Timing"
+msgstr ""
+
+#: includes/class-settings-admin.php:121
+msgid "You set when each message goes out in its editor."
+msgstr ""
+
+#: includes/class-settings-admin.php:125
+msgid "Link validity in the message (days)"
+msgstr ""
+
+#: includes/class-settings-admin.php:125
+msgid "From 1 to 30 days, no longer than the personal data retention period. The payment link in the unpaid order reminder is valid for at most 2 days."
+msgstr ""
+
+#: includes/class-settings-admin.php:126
+msgid "Attribution window (days)"
+msgstr ""
+
+#: includes/class-settings-admin.php:126
+msgid "How many days after a link click a paid order counts toward the message in reports. From 1 to 30, default 7. It changes only how things are counted, not the data."
+msgstr ""
+
+#: includes/class-settings-admin.php:131
+msgid "Data storage"
+msgstr ""
+
+#: includes/class-settings-admin.php:133
+msgid "Record link clicks"
+msgstr ""
+
+#: includes/class-settings-admin.php:133
+msgid "Off by default. On: the plugin records that a link in a reminder was opened and counts a paid order after it as recovered. Off: no new clicks are saved and the links still work. Clicks recorded earlier stay in reports until the statistics history is deleted. Before you turn it on, check that you have a legal basis and that your privacy policy mentions it."
+msgstr ""
+
+#: includes/class-settings-admin.php:134
+msgid "Personal data and cart deleted after (days since last activity)"
+msgstr ""
+
+#: includes/class-settings-admin.php:134
+msgid "From 1 to 365, default 7. Note: shortening this period will delete older personal data during the next automatic cleanup, and this cannot be undone."
+msgstr ""
+
+#: includes/class-settings-admin.php:135
+msgid "Statistics record (without email and cart) deleted after (days)"
+msgstr ""
+
+#: includes/class-settings-admin.php:135
+msgid "Not shorter than the period above, at most 730, default 90. Reports will not reach further back than this number of days."
+msgstr ""
+
+#: includes/class-settings-admin.php:136
+msgid "Delete all plugin data when it is uninstalled"
+msgstr ""
+
+#: includes/class-settings-admin.php:136
+msgid "Unticked by default: deleting the plugin removes nothing (neither does deactivation). When ticked, deleting the plugin (the “Delete” button on the plugins list) removes the cart and history tables, the settings, the message texts, and the reminder opt-out markers in orders. This cannot be undone."
+msgstr ""
+
+#: includes/class-settings-admin.php:141
+msgid "Message appearance"
+msgstr ""
+
+#: includes/class-settings-admin.php:143
+msgid "Button and heading colour"
+msgstr ""
+
+#: includes/class-settings-admin.php:145
+msgid "Format #rrggbb, e.g. #2872fa. Empty field = automatic colour (the field shows which one): the plugin takes the colour changed in the WooCommerce email settings, and if there is none, the theme’s button colour."
+msgstr ""
+
+#: includes/class-settings-admin.php:150
+msgid "Consent at checkout"
+msgstr ""
+
+#: includes/class-settings-admin.php:156
+msgid "Consent checkbox at checkout (recommended in the EU, GDPR)"
+msgstr ""
+
+#: includes/class-settings-admin.php:158
+msgid "On: customers see an unticked checkbox, and their address and cart are saved only after they tick it. Off: there is no checkbox, and the address and cart are saved after the customer enters an email address. Turning it off is an option only for countries whose privacy and data collection laws allow it. Being outside the EU is not enough. Check the rules that apply to your store and your customers. If your store is in the EU (including Poland) or sells to customers in the EU, keep it on."
+msgstr ""
+
+#: includes/class-settings-admin.php:159
+msgid "When you turn the checkbox back on, reminders still waiting for customers saved without it are cancelled, and their saved email address and cart are deleted."
+msgstr ""
+
+#: includes/class-settings-admin.php:161
+msgid "No privacy policy page is set in WordPress (Settings, Privacy), so customers see no link to it next to the email field. Make sure your store gives them this information."
+msgstr ""
+
+#: includes/class-settings-admin.php:165
+msgid "Turning off the consent checkbox"
+msgstr ""
+
+#: includes/class-settings-admin.php:166
+msgid "Customers will not see the consent checkbox. The plugin will save their address and cart and send them reminders. Turning the checkbox off is an option only for countries whose privacy and data collection laws allow it. Being outside the EU is not enough. If your store is in the EU (including Poland) or sells to customers in the EU, keep it on."
+msgstr ""
+
+#: includes/class-settings-admin.php:167
+msgid "By clicking “Confirm and turn off” you declare: “I have checked the rules that apply to my store and customers. I turn this mode on at my own responsibility.”"
+msgstr ""
+
+#: includes/class-settings-admin.php:169
+msgid "Confirm and turn off"
+msgstr ""
+
+#: includes/class-settings-admin.php:170
+msgid "Cancel"
+msgstr ""
+
+#: includes/class-settings-admin.php:174
+msgid "Text of the checkbox below the email address"
+msgstr ""
+
+#: includes/class-settings-admin.php:181
+#, php-format
+msgid "Used when the checkbox is on. Empty = default text (shown as a hint). Up to 400 characters, no formatting. Every change of the content creates a new version of the text saved with the customer’s consent. Current version: %s."
+msgstr ""
+
+#: includes/class-settings-admin.php:189
+msgid "Information below the email field (optional, used when the checkbox is off)"
+msgstr ""
+
+#: includes/class-settings-admin.php:191
+msgid "Insert example"
+msgstr ""
+
+#: includes/class-settings-admin.php:192
+msgid "Empty = customers see nothing there. If you enter text, a “No, thanks” link is added after it. If the text cannot be displayed on the page, the address is not saved. Up to 400 characters."
+msgstr ""
+
+#: includes/class-settings-admin.php:197
+msgid "What data we save and for how long"
+msgstr ""
+
+#: includes/class-settings-admin.php:205
+#, php-format
+msgid "Only after the customer ticks the consent box (the box is unticked by default): email address, cart contents, consent date, version and wording. The address and cart are deleted %1$d days after the last activity, and the rest of the record, kept for statistics, after %2$d days. The unpaid order reminder (a separate switch above) reads the address from the order itself and does not save it a second time. The plugin does not send data to external servers and does not save the IP address."
+msgstr ""
+
+#: includes/class-settings-admin.php:207
+#, php-format
+msgid "The consent checkbox is off: the email address and cart contents are saved after the customer enters the address. They are deleted %1$d days after the last activity, and the rest of the record, kept for statistics, after %2$d days. After an opt-out with the link in a message the plugin keeps a one-way fingerprint of the address (not the address itself). The unpaid order reminder (a separate switch above) reads the address from the order itself and does not save it a second time. The plugin does not send data to external servers and does not save the IP address."
+msgstr ""
+
+#: includes/class-settings-admin.php:217
+msgid "Information for customers (for the privacy policy)"
+msgstr ""
+
+#: includes/class-settings-admin.php:219
+msgid "Draft text to copy"
+msgstr ""
+
+#: includes/class-settings-admin.php:221
+msgid "This is a draft describing how the plugin works, not legal advice. Have a lawyer review it before publishing: the legal basis and final wording depend on your store. The same draft is in the WordPress privacy guide (Settings, Privacy)."
+msgstr ""
+
+#: includes/class-settings-admin.php:225
+msgid "Save settings"
+msgstr ""
+
+#: includes/class-settings.php:27
+msgid "Save my cart and send me reminders about my unfinished order at this email address. I can withdraw my consent at any time, for example with the link in the message."
+msgstr ""
+
+#: includes/class-settings.php:164
+msgid "We will remember your cart and, if needed, remind you about it by email."
+msgstr ""
+
+#. Plugin Name of the plugin
+#: cart-helper.php
+msgid "Cart Helper – Abandoned Cart Recovery for WooCommerce"
+msgstr ""
+
+#. Description of the plugin
+#: cart-helper.php
+msgid "Email reminders about abandoned carts and unpaid orders in WooCommerce, with a link to finish the purchase."
+msgstr ""
+
